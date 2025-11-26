@@ -1,0 +1,18 @@
+# IPL Analytics (SQL Project)
+
+This project models a simplified IPL database in MySQL and performs analytics on
+teams, players, venues, and matches.
+
+## Tech
+- MySQL 8
+- SQL (joins, aggregations, window-style analysis)
+
+## Files
+- schema.sql – database & tables
+- sample_data.sql – small realistic dataset
+- analysis_queries.sql – analytical queries for insights
+
+## How to run
+1. CREATE DATABASE and tables: run `schema.sql`
+2. Insert sample data: run `sample_data.sql`
+3. Run analysis queries: execute `analysis_queries.sql`
